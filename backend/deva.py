@@ -34,15 +34,3 @@ def best_first_search(start, goal):
         print("Visiting Node:", current)
 
         if current == goal:
-            print("Goal Node Found!")
-            return
-
-        if current not in visited:
-            visited.add(current)
-
-            for neighbor in graph[current]:
-                if neighbor not in visited:
-                    heapq.heappush(pq, (heuristics[neighbor], neighbor))
-
-    print("Goal Node Not Found.")
-best_first_search('S', 'G')
